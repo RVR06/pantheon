@@ -1,12 +1,12 @@
-# 0001. Use Harp (Kafka) as the event backbone
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-20
-
-## Status
-
-Accepted
+---
+title: Use Harp (Kafka) as the event backbone
+index: 1
+status: Accepted
+date: 2026-01-20
+author: romain.vasseur
+technologies: [Apache Kafka]
+elements: [Ambrosia Search, Feed Service, Harp, Muses]
+---
 
 ## Decision Outcome
 

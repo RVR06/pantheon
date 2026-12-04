@@ -1,12 +1,14 @@
-# 0016. Unexpose Hecate's Admin Console, keep only the OIDC frontchannel public
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-23
-
-## Status
-
-Accepted
+---
+title: Unexpose Hecate's Admin Console, keep only the OIDC frontchannel public
+index: 16
+status: Accepted
+date: 2026-10-23
+author: romain.vasseur
+technologies: [Keycloak]
+elements: [Hecate]
+related: [10, 11, 14]
+supersedes: [15]
+---
 
 ## Decision Outcome
 

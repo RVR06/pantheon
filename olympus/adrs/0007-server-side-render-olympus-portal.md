@@ -1,12 +1,12 @@
-# 0007. Server-side render Olympus Portal
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-07-01
-
-## Status
-
-Rejected
+---
+title: Server-side render Olympus Portal
+index: 7
+status: Rejected
+date: 2026-07-01
+author: romain.vasseur
+technologies: [React]
+elements: [Olympus Portal]
+---
 
 ## Decision Outcome
 

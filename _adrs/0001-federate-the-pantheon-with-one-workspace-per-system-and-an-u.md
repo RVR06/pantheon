@@ -1,12 +1,12 @@
-# 0001. Federate the pantheon with one workspace per system and an umbrella
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-22
-
-## Status
-
-Accepted
+---
+title: Federate the pantheon with one workspace per system and an umbrella
+index: 1
+status: Accepted
+date: 2026-09-22
+author: romain.vasseur
+technologies: [Federated workspaces, Structurizr DSL]
+elements: []
+---
 
 ## Decision Outcome
 

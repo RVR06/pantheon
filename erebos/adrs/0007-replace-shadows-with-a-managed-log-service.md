@@ -1,12 +1,12 @@
-# 0007. Replace Shadows with a managed log service
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-06-18
-
-## Status
-
-Rejected
+---
+title: Replace Shadows with a managed log service
+index: 7
+status: Rejected
+date: 2026-06-18
+author: romain.vasseur
+technologies: [Elasticsearch]
+elements: [Shadows]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0004. Orchestrate Reaper with Harvest Scheduler (Airflow)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-23
-
-## Status
-
-Accepted
+---
+title: Orchestrate Reaper with Harvest Scheduler (Airflow)
+index: 4
+status: Accepted
+date: 2026-02-23
+author: romain.vasseur
+technologies: [Airflow]
+elements: [Harvest Scheduler, Reaper]
+---
 
 ## Decision Outcome
 

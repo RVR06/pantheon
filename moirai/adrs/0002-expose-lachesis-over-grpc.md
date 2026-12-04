@@ -1,12 +1,12 @@
-# 0002. Expose Lachesis over gRPC
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-24
-
-## Status
-
-Accepted
+---
+title: Expose Lachesis over gRPC
+index: 2
+status: Accepted
+date: 2026-02-24
+author: romain.vasseur
+technologies: [.NET, gRPC]
+elements: [Clotho, Lachesis, Spindle Console]
+---
 
 ## Decision Outcome
 

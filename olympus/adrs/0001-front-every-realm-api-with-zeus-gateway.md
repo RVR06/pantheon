@@ -1,12 +1,12 @@
-# 0001. Front every realm API with Zeus Gateway
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-04
-
-## Status
-
-Accepted
+---
+title: Front every realm API with Zeus Gateway
+index: 1
+status: Accepted
+date: 2026-02-04
+author: romain.vasseur
+technologies: [YARP]
+elements: [Zeus Gateway]
+---
 
 ## Decision Outcome
 

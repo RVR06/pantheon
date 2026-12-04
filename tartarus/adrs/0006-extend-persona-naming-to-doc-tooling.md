@@ -1,12 +1,13 @@
-# 0006. Extend persona naming to doc tooling
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-02
-
-## Status
-
-Accepted
+---
+title: Extend persona naming to doc tooling
+index: 6
+status: Accepted
+date: 2026-10-02
+author: romain.vasseur
+technologies: [Structurizr Lite]
+elements: [Clio, Themis]
+related: [3, 4]
+---
 
 ## Decision Outcome
 

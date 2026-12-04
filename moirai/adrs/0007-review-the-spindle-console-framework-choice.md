@@ -1,12 +1,13 @@
-# 0007. Review the Spindle Console framework choice
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-05
-
-## Status
-
-Proposed
+---
+title: Review the Spindle Console framework choice
+index: 7
+status: Proposed
+date: 2026-09-05
+author: romain.vasseur
+technologies: []
+elements: [Spindle Console]
+supersedes: [6]
+---
 
 ## Decision Outcome
 

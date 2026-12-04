@@ -1,12 +1,12 @@
-# 0007. Serve ONNX models in-process from Feed Service
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-02
-
-## Status
-
-Proposed
+---
+title: Serve ONNX models in-process from Feed Service
+index: 7
+status: Proposed
+date: 2026-09-02
+author: romain.vasseur
+technologies: [ONNX Runtime]
+elements: [Feed Service]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0006. Use Angular for Elysian Fields
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-05-20
-
-## Status
-
-Deprecated
+---
+title: Use Angular for Elysian Fields
+index: 6
+status: Deprecated
+date: 2026-05-20
+author: romain.vasseur
+technologies: [Angular]
+elements: [Elysian Fields]
+---
 
 ## Decision Outcome
 

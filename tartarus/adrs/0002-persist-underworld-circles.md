@@ -1,12 +1,13 @@
-# 0002. Persist the Underworld's circles
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-21
-
-## Status
-
-Accepted
+---
+title: Persist the Underworld's circles
+index: 2
+status: Accepted
+date: 2026-09-21
+author: romain.vasseur
+technologies: [PostgreSQL]
+elements: [Charon, Minos, Mnemosyne]
+related: [1, 4, 9]
+---
 
 ## Decision Outcome
 

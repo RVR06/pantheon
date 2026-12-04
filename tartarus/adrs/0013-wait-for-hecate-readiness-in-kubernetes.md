@@ -1,12 +1,13 @@
-# 0013. Wait for Hecate readiness in Kubernetes
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-22
-
-## Status
-
-Accepted
+---
+title: Wait for Hecate readiness in Kubernetes
+index: 13
+status: Accepted
+date: 2026-10-22
+author: romain.vasseur
+technologies: []
+elements: [Cerberus, Charon, Hecate]
+related: [7, 11, 14]
+---
 
 ## Decision Outcome
 

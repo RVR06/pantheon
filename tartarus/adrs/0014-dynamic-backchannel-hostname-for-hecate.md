@@ -1,12 +1,13 @@
-# 0014. Dynamic backchannel hostname for Hecate
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-22
-
-## Status
-
-Accepted
+---
+title: Dynamic backchannel hostname for Hecate
+index: 14
+status: Accepted
+date: 2026-10-22
+author: romain.vasseur
+technologies: [Keycloak]
+elements: [Cerberus, Hecate]
+related: [10, 11, 12, 13]
+---
 
 ## Decision Outcome
 

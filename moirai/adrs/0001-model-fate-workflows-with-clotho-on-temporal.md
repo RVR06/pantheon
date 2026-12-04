@@ -1,12 +1,12 @@
-# 0001. Model fate workflows with Clotho on Temporal
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-02
-
-## Status
-
-Accepted
+---
+title: Model fate workflows with Clotho on Temporal
+index: 1
+status: Accepted
+date: 2026-02-02
+author: romain.vasseur
+technologies: [Temporal]
+elements: [Clotho]
+---
 
 ## Decision Outcome
 

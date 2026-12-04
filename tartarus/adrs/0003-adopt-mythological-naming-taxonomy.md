@@ -1,12 +1,13 @@
-# 0003. Adopt a consistent mythological naming taxonomy
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-21
-
-## Status
-
-Accepted
+---
+title: Adopt a consistent mythological naming taxonomy
+index: 3
+status: Accepted
+date: 2026-09-21
+author: romain.vasseur
+technologies: []
+elements: [Cerberus, Charon, Minos, Tartarus]
+related: [4, 6]
+---
 
 ## Decision Outcome
 

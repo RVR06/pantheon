@@ -1,12 +1,12 @@
-# 0003. Store traces in Twilight (Grafana Tempo)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-19
-
-## Status
-
-Accepted
+---
+title: Store traces in Twilight (Grafana Tempo)
+index: 3
+status: Accepted
+date: 2026-02-19
+author: romain.vasseur
+technologies: [Grafana Tempo]
+elements: [Twilight]
+---
 
 ## Decision Outcome
 

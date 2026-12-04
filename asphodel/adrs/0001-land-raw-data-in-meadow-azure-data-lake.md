@@ -1,12 +1,12 @@
-# 0001. Land raw data in Meadow (Azure Data Lake)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-12
-
-## Status
-
-Accepted
+---
+title: Land raw data in Meadow (Azure Data Lake)
+index: 1
+status: Accepted
+date: 2026-01-12
+author: romain.vasseur
+technologies: [Azure Data Lake]
+elements: [Meadow]
+---
 
 ## Decision Outcome
 

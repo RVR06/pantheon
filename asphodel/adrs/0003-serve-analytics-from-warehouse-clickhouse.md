@@ -1,12 +1,12 @@
-# 0003. Serve analytics from Warehouse (ClickHouse)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-17
-
-## Status
-
-Proposed
+---
+title: Serve analytics from Warehouse (ClickHouse)
+index: 3
+status: Proposed
+date: 2026-03-17
+author: romain.vasseur
+technologies: [ClickHouse]
+elements: [Warehouse]
+---
 
 ## Decision Outcome
 

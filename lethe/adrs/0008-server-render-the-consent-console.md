@@ -1,12 +1,12 @@
-# 0008. Server-render the Consent Console
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-06-02
-
-## Status
-
-Rejected
+---
+title: Server-render the Consent Console
+index: 8
+status: Rejected
+date: 2026-06-02
+author: romain.vasseur
+technologies: [Blazor WebAssembly]
+elements: [Consent Console]
+---
 
 ## Decision Outcome
 

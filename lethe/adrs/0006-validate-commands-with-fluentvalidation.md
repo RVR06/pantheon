@@ -1,12 +1,12 @@
-# 0006. Validate commands with FluentValidation
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-05-14
-
-## Status
-
-Accepted
+---
+title: Validate commands with FluentValidation
+index: 6
+status: Accepted
+date: 2026-05-14
+author: romain.vasseur
+technologies: [FluentValidation]
+elements: [Lethe API, Request Validator]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0002. Transform with Reaper (Apache Spark)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-28
-
-## Status
-
-Accepted
+---
+title: Transform with Reaper (Apache Spark)
+index: 2
+status: Accepted
+date: 2026-01-28
+author: romain.vasseur
+technologies: [Apache Spark, PySpark, Spark SQL]
+elements: [Reaper]
+---
 
 ## Decision Outcome
 

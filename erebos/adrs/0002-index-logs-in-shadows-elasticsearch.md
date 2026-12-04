@@ -1,12 +1,12 @@
-# 0002. Index logs in Shadows (Elasticsearch)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-25
-
-## Status
-
-Accepted
+---
+title: Index logs in Shadows (Elasticsearch)
+index: 2
+status: Accepted
+date: 2026-01-25
+author: romain.vasseur
+technologies: [Elasticsearch]
+elements: [Shadows]
+---
 
 ## Decision Outcome
 

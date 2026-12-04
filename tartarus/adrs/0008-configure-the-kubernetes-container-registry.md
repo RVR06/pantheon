@@ -1,12 +1,13 @@
-# 0008. Configure the Kubernetes container registry and namespace
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-21
-
-## Status
-
-Accepted
+---
+title: Configure the Kubernetes container registry and namespace
+index: 8
+status: Accepted
+date: 2026-10-21
+author: romain.vasseur
+technologies: []
+elements: []
+related: [3, 4, 7]
+---
 
 ## Decision Outcome
 

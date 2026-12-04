@@ -1,12 +1,13 @@
-# 0006. Move the Forge Worker to a .NET Worker Service
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-06-09
-
-## Status
-
-Accepted
+---
+title: Move the Forge Worker to a .NET Worker Service
+index: 6
+status: Accepted
+date: 2026-06-09
+author: romain.vasseur
+technologies: [.NET Worker Service, Go]
+elements: [Forge Worker, Hephaestus CLI]
+supersedes: [5]
+---
 
 ## Decision Outcome
 

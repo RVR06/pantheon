@@ -1,12 +1,12 @@
-# 0005. Expose Pythia API through GraphQL (Apollo Server)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-08
-
-## Status
-
-Accepted
+---
+title: Expose Pythia API through GraphQL (Apollo Server)
+index: 5
+status: Accepted
+date: 2026-04-08
+author: romain.vasseur
+technologies: [Apollo Server, DataLoader, Node.js]
+elements: [Pythia API]
+---
 
 ## Decision Outcome
 

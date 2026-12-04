@@ -1,12 +1,13 @@
-# 0006. Use Vue for Spindle Console
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-10
-
-## Status
-
-Superseded by ADR-0007
+---
+title: Use Vue for Spindle Console
+index: 6
+status: Superseded by ADR-0007
+date: 2026-03-10
+author: romain.vasseur
+technologies: [TypeScript, Vue]
+elements: [Spindle Console]
+superseded-by: [7]
+---
 
 ## Decision Outcome
 

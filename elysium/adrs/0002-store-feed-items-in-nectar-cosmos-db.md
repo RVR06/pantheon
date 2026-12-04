@@ -1,12 +1,12 @@
-# 0002. Store feed items in Nectar (Cosmos DB)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-05
-
-## Status
-
-Accepted
+---
+title: Store feed items in Nectar (Cosmos DB)
+index: 2
+status: Accepted
+date: 2026-02-05
+author: romain.vasseur
+technologies: [Azure Cosmos DB]
+elements: [Nectar]
+---
 
 ## Decision Outcome
 

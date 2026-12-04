@@ -1,12 +1,12 @@
-# 0006. Adopt Prometheus remote-write for metrics
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-08-12
-
-## Status
-
-Proposed
+---
+title: Adopt Prometheus remote-write for metrics
+index: 6
+status: Proposed
+date: 2026-08-12
+author: romain.vasseur
+technologies: []
+elements: [Torch]
+---
 
 ## Decision Outcome
 

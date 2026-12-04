@@ -1,12 +1,13 @@
-# 0005. Write the Forge Worker in Go
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-20
-
-## Status
-
-Superseded by ADR-0006
+---
+title: Write the Forge Worker in Go
+index: 5
+status: Superseded by ADR 0006
+date: 2026-04-20
+author: romain.vasseur
+technologies: [Go]
+elements: [Forge Worker]
+superseded-by: [6]
+---
 
 ## Decision Outcome
 

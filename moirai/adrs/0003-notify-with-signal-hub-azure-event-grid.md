@@ -1,12 +1,12 @@
-# 0003. Notify with Signal Hub (Azure Event Grid)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-30
-
-## Status
-
-Accepted
+---
+title: Notify with Signal Hub (Azure Event Grid)
+index: 3
+status: Accepted
+date: 2026-03-30
+author: romain.vasseur
+technologies: [Azure Event Grid]
+elements: [Atropos, Signal Hub]
+---
 
 ## Decision Outcome
 

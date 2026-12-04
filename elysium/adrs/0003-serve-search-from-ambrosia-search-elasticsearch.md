@@ -1,12 +1,12 @@
-# 0003. Serve search from Ambrosia Search (Elasticsearch)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-03
-
-## Status
-
-Accepted
+---
+title: Serve search from Ambrosia Search (Elasticsearch)
+index: 3
+status: Accepted
+date: 2026-03-03
+author: romain.vasseur
+technologies: [Elasticsearch]
+elements: [Ambrosia Search]
+---
 
 ## Decision Outcome
 

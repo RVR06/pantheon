@@ -1,12 +1,12 @@
-# 0004. Rate limit at the edge with System.Threading.RateLimiting
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-02
-
-## Status
-
-Accepted
+---
+title: Rate limit at the edge with System.Threading.RateLimiting
+index: 4
+status: Accepted
+date: 2026-04-02
+author: romain.vasseur
+technologies: [System.Threading.RateLimiting]
+elements: [Ambrosia, Rate Limiter, Zeus Gateway]
+---
 
 ## Decision Outcome
 

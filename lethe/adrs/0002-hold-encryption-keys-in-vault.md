@@ -1,12 +1,12 @@
-# 0002. Hold encryption keys in Vault
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-30
-
-## Status
-
-Accepted
+---
+title: Hold encryption keys in Vault
+index: 2
+status: Accepted
+date: 2026-01-30
+author: romain.vasseur
+technologies: [HashiCorp Vault]
+elements: [Vault]
+---
 
 ## Decision Outcome
 

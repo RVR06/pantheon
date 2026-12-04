@@ -1,12 +1,12 @@
-# 0005. Centralize .NET build configuration
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-21
-
-## Status
-
-Accepted
+---
+title: Centralize .NET build configuration
+index: 5
+status: Accepted
+date: 2026-09-21
+author: romain.vasseur
+technologies: [Central Package Management (.NET)]
+elements: []
+---
 
 ## Decision Outcome
 

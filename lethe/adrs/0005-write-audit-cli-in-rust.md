@@ -1,12 +1,12 @@
-# 0005. Write Audit CLI in Rust
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-21
-
-## Status
-
-Accepted
+---
+title: Write Audit CLI in Rust
+index: 5
+status: Accepted
+date: 2026-04-21
+author: romain.vasseur
+technologies: [Rust]
+elements: [Audit CLI]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0006. Publish Dashboards in Grafana
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-05-12
-
-## Status
-
-Accepted
+---
+title: Publish Dashboards in Grafana
+index: 6
+status: Accepted
+date: 2026-05-12
+author: romain.vasseur
+technologies: [Grafana]
+elements: [Dashboards]
+---
 
 ## Decision Outcome
 

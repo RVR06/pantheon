@@ -1,12 +1,12 @@
-# 0003. Fan telemetry into Erebos from every realm
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-24
-
-## Status
-
-Accepted
+---
+title: Fan telemetry into Erebos from every realm
+index: 3
+status: Accepted
+date: 2026-09-24
+author: romain.vasseur
+technologies: [OpenTelemetry]
+elements: [Erebos, Torch, Watchtower]
+---
 
 ## Decision Outcome
 

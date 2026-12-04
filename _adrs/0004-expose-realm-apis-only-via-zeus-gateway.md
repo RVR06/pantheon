@@ -1,12 +1,12 @@
-# 0004. Expose realm APIs only via Zeus Gateway
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-25
-
-## Status
-
-Accepted
+---
+title: Expose realm APIs only via Zeus Gateway
+index: 4
+status: Accepted
+date: 2026-09-25
+author: romain.vasseur
+technologies: []
+elements: [Olympus, Zeus Gateway]
+---
 
 ## Decision Outcome
 

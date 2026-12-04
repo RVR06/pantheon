@@ -1,12 +1,13 @@
-# 0004. Adopt tech-agnostic persona naming
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-21
-
-## Status
-
-Accepted
+---
+title: Adopt tech-agnostic persona naming
+index: 4
+status: Accepted
+date: 2026-09-21
+author: romain.vasseur
+technologies: [Keycloak, pgweb]
+elements: [Anamnesis, Hecate]
+related: [3, 6]
+---
 
 ## Decision Outcome
 

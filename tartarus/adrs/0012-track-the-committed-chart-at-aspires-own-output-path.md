@@ -1,12 +1,13 @@
-# 0012. Track the committed chart at Aspire's own output path
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-21
-
-## Status
-
-Accepted
+---
+title: Track the committed chart at Aspire's own output path
+index: 12
+status: Accepted
+date: 2026-10-21
+author: romain.vasseur
+technologies: []
+elements: []
+related: [8, 11]
+---
 
 ## Decision Outcome
 

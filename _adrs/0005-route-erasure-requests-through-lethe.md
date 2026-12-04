@@ -1,12 +1,12 @@
-# 0005. Route erasure requests through Lethe
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-26
-
-## Status
-
-Accepted
+---
+title: Route erasure requests through Lethe
+index: 5
+status: Accepted
+date: 2026-09-26
+author: romain.vasseur
+technologies: []
+elements: [Lethe, Shredder]
+---
 
 ## Decision Outcome
 

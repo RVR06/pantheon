@@ -1,12 +1,12 @@
-# 0004. Visualise with Watchtower (Grafana)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-11
-
-## Status
-
-Accepted
+---
+title: Visualise with Watchtower (Grafana)
+index: 4
+status: Accepted
+date: 2026-03-11
+author: romain.vasseur
+technologies: [Grafana]
+elements: [Watchtower]
+---
 
 ## Decision Outcome
 

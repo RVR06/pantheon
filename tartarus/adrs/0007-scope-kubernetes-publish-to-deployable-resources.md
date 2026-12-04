@@ -1,12 +1,13 @@
-# 0007. Scope the Kubernetes publish target to deployable resources
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-21
-
-## Status
-
-Accepted
+---
+title: Scope the Kubernetes publish target to deployable resources
+index: 7
+status: Accepted
+date: 2026-10-21
+author: romain.vasseur
+technologies: [Keycloak]
+elements: [Clio, Hecate, Themis]
+related: [4, 6]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0007. Use Wolverine for command handling
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-08-25
-
-## Status
-
-Proposed
+---
+title: Use Wolverine for command handling
+index: 7
+status: Proposed
+date: 2026-08-25
+author: romain.vasseur
+technologies: [Wolverine]
+elements: [Lethe API, Outbox]
+---
 
 ## Decision Outcome
 

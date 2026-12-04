@@ -1,12 +1,12 @@
-# 0008. Allow realms to read each other through shared caches
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-29
-
-## Status
-
-Rejected
+---
+title: Allow realms to read each other through shared caches
+index: 8
+status: Rejected
+date: 2026-09-29
+author: romain.vasseur
+technologies: []
+elements: [Ambrosia]
+---
 
 ## Decision Outcome
 

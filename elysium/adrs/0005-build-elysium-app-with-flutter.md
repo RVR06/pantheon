@@ -1,12 +1,12 @@
-# 0005. Build Elysium App with Flutter
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-05-06
-
-## Status
-
-Accepted
+---
+title: Build Elysium App with Flutter
+index: 5
+status: Accepted
+date: 2026-05-06
+author: romain.vasseur
+technologies: [Flutter]
+elements: [Elysium App]
+---
 
 ## Decision Outcome
 

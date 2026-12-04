@@ -1,12 +1,13 @@
-# 0011. Front Hecate, Cerberus, and the dashboard with Traefik IngressRoutes
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-21
-
-## Status
-
-Accepted
+---
+title: Front Hecate, Cerberus, and the dashboard with Traefik IngressRoutes
+index: 11
+status: Accepted
+date: 2026-10-21
+author: romain.vasseur
+technologies: []
+elements: [Cerberus, Hecate]
+related: [7, 8, 10]
+---
 
 ## Decision Outcome
 

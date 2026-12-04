@@ -1,12 +1,12 @@
-# 0001. Collect telemetry with Torch (OpenTelemetry Collector)
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-10
-
-## Status
-
-Accepted
+---
+title: Collect telemetry with Torch (OpenTelemetry Collector)
+index: 1
+status: Accepted
+date: 2026-01-10
+author: romain.vasseur
+technologies: [OpenTelemetry Collector]
+elements: [Shadows, Torch, Twilight]
+---
 
 ## Decision Outcome
 

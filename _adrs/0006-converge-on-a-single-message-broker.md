@@ -1,12 +1,13 @@
-# 0006. Converge on a single message broker
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-02
-
-## Status
-
-Proposed
+---
+title: Converge on a single message broker
+index: 6
+status: Superseded by ADR 0009
+date: 2026-10-02
+author: romain.vasseur
+technologies: [RabbitMQ]
+elements: []
+superseded-by: [9]
+---
 
 ## Decision Outcome
 

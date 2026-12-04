@@ -1,12 +1,12 @@
-# 0002. Integrate realms through events rather than shared databases
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-23
-
-## Status
-
-Accepted
+---
+title: Integrate realms through events rather than shared databases
+index: 2
+status: Accepted
+date: 2026-09-23
+author: romain.vasseur
+technologies: []
+elements: [Harp, Hermes, River, Signal Hub, Zeus Gateway]
+---
 
 ## Decision Outcome
 

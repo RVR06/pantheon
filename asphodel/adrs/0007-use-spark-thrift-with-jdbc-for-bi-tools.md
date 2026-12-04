@@ -1,12 +1,12 @@
-# 0007. Use Spark Thrift with JDBC for BI tools
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-06-03
-
-## Status
-
-Rejected
+---
+title: Use Spark Thrift with JDBC for BI tools
+index: 7
+status: Rejected
+date: 2026-06-03
+author: romain.vasseur
+technologies: [Apache Spark, JDBC]
+elements: [Reaper, Warehouse]
+---
 
 ## Decision Outcome
 

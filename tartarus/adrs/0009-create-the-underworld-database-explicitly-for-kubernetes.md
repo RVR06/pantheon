@@ -1,12 +1,13 @@
-# 0009. Create the underworld database explicitly for Kubernetes
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-21
-
-## Status
-
-Accepted
+---
+title: Create the underworld database explicitly for Kubernetes
+index: 9
+status: Accepted
+date: 2026-10-21
+author: romain.vasseur
+technologies: [PostgreSQL]
+elements: [Mnemosyne]
+related: [2, 7]
+---
 
 ## Decision Outcome
 

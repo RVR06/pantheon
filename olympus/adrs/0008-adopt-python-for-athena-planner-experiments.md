@@ -1,12 +1,12 @@
-# 0008. Adopt Python for Athena Planner experiments
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-10
-
-## Status
-
-Proposed
+---
+title: Adopt Python for Athena Planner experiments
+index: 8
+status: Proposed
+date: 2026-09-10
+author: romain.vasseur
+technologies: [FastAPI, Python]
+elements: [Athena Planner]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0003. Cache plans in Ambrosia (Redis) with a short TTL
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-12
-
-## Status
-
-Accepted
+---
+title: Cache plans in Ambrosia (Redis) with a short TTL
+index: 3
+status: Accepted
+date: 2026-03-12
+author: romain.vasseur
+technologies: [Redis]
+elements: [Ambrosia, Athena Planner]
+---
 
 ## Decision Outcome
 

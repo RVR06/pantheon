@@ -1,12 +1,12 @@
-# 0004. Choose NATS JetStream for River
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-03-19
-
-## Status
-
-Accepted
+---
+title: Choose NATS JetStream for River
+index: 4
+status: Accepted
+date: 2026-03-19
+author: romain.vasseur
+technologies: [NATS JetStream]
+elements: [River]
+---
 
 ## Decision Outcome
 

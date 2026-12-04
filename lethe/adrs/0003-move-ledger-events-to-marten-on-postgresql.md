@@ -1,12 +1,12 @@
-# 0003. Move Ledger events to Marten on PostgreSQL
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-26
-
-## Status
-
-Accepted
+---
+title: Move Ledger events to Marten on PostgreSQL
+index: 3
+status: Accepted
+date: 2026-02-26
+author: romain.vasseur
+technologies: [Marten, PostgreSQL]
+elements: [Ledger]
+---
 
 ## Decision Outcome
 

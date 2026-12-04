@@ -1,12 +1,12 @@
-# 0004. Keep the Kotlin Muses worker on Kafka Streams
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-14
-
-## Status
-
-Accepted
+---
+title: Keep the Kotlin Muses worker on Kafka Streams
+index: 4
+status: Accepted
+date: 2026-04-14
+author: romain.vasseur
+technologies: [Kafka Streams, Kotlin]
+elements: [Muses]
+---
 
 ## Decision Outcome
 

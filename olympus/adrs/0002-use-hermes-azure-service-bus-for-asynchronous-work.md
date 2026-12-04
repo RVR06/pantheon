@@ -1,12 +1,12 @@
-# 0002. Use Hermes (Azure Service Bus) for asynchronous work
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-02-18
-
-## Status
-
-Accepted
+---
+title: Use Hermes (Azure Service Bus) for asynchronous work
+index: 2
+status: Accepted
+date: 2026-02-18
+author: romain.vasseur
+technologies: [Azure Service Bus]
+elements: [Athena Planner, Forge Worker, Hermes]
+---
 
 ## Decision Outcome
 

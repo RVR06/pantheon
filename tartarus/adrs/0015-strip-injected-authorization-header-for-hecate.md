@@ -1,12 +1,14 @@
-# 0015. Strip injected Authorization header for Hecate
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-22
-
-## Status
-
-Superseded by [ADR-0016](./0016-unexpose-hecate-admin-console.md)
+---
+title: Strip injected Authorization header for Hecate
+index: 15
+status: Superseded by ADR 0016
+date: 2026-10-22
+author: romain.vasseur
+technologies: [Keycloak]
+elements: [Hecate]
+related: [11, 13, 14]
+superseded-by: [16]
+---
 
 ## Decision Outcome
 

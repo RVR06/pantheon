@@ -1,12 +1,12 @@
-# 0007. Let every team own its styling and icons
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-27
-
-## Status
-
-Accepted
+---
+title: Let every team own its styling and icons
+index: 7
+status: Accepted
+date: 2026-09-27
+author: romain.vasseur
+technologies: [Structurizr DSL]
+elements: []
+---
 
 ## Decision Outcome
 

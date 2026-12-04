@@ -1,12 +1,12 @@
-# 0004. Run Atropos as an Azure Function
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-17
-
-## Status
-
-Accepted
+---
+title: Run Atropos as an Azure Function
+index: 4
+status: Accepted
+date: 2026-04-17
+author: romain.vasseur
+technologies: [Azure Function]
+elements: [Atropos]
+---
 
 ## Decision Outcome
 

@@ -1,12 +1,12 @@
-# 0005. Persist Loom in PostgreSQL
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-05-05
-
-## Status
-
-Accepted
+---
+title: Persist Loom in PostgreSQL
+index: 5
+status: Accepted
+date: 2026-05-05
+author: romain.vasseur
+technologies: [PostgreSQL]
+elements: [Loom]
+---
 
 ## Decision Outcome
 

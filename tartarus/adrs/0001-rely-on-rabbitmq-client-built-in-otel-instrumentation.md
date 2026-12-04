@@ -1,12 +1,13 @@
-# 0001. Rely on RabbitMQ.Client's built-in OTEL instrumentation
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-09-21
-
-## Status
-
-Accepted
+---
+title: Rely on RabbitMQ.Client's built-in OTEL instrumentation
+index: 1
+status: Accepted
+date: 2026-09-21
+author: romain.vasseur
+technologies: [OpenTelemetry, RabbitMQ.Client]
+elements: [Charon, Minos, Styx]
+related: [2]
+---
 
 ## Decision Outcome
 

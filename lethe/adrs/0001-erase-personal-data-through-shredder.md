@@ -1,12 +1,12 @@
-# 0001. Erase personal data through Shredder
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-01-15
-
-## Status
-
-Accepted
+---
+title: Erase personal data through Shredder
+index: 1
+status: Accepted
+date: 2026-01-15
+author: romain.vasseur
+technologies: []
+elements: [Lethe API, Shredder]
+---
 
 ## Decision Outcome
 

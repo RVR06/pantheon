@@ -1,12 +1,13 @@
-# 0010. Run Hecate over plain HTTP behind the Kubernetes ingress
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-10-21
-
-## Status
-
-Accepted
+---
+title: Run Hecate over plain HTTP behind the Kubernetes ingress
+index: 10
+status: Accepted
+date: 2026-10-21
+author: romain.vasseur
+technologies: [Keycloak]
+elements: [Hecate]
+related: [7]
+---
 
 ## Decision Outcome
 

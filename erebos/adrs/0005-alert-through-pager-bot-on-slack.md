@@ -1,12 +1,12 @@
-# 0005. Alert through Pager Bot on Slack
-
-![](https://img.shields.io/badge/author-romain.vasseur-ef8d22)
-
-Date: 2026-04-09
-
-## Status
-
-Accepted
+---
+title: Alert through Pager Bot on Slack
+index: 5
+status: Accepted
+date: 2026-04-09
+author: romain.vasseur
+technologies: [Slack Bot]
+elements: [Pager Bot]
+---
 
 ## Decision Outcome
 
