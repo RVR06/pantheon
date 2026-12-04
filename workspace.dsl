@@ -32,13 +32,27 @@ workspace "Da Pantheon" "Cloud landscape." {
 		// Ecosystem personas: they live above the systems and cross several of them, unlike the system-level Hero, Titan or Aeacus.
 		psyche = person "Psyche" "A mortal pilgrim whose journey crosses the realms: she consents, is planned for, and is followed from Olympus to Elysium." {
 			-> lethe "Grants consent to"
+			-> lethe.consent "Grants consent through" "HTTPS"
+			-> lethe.api.consentctl "Records her consent with" "HTTPS"
 			-> olympus "Asks for a journey from"
+			-> olympus.portal "Requests a journey in" "HTTPS"
+			-> olympus.zeus.router "Enters the realms through" "HTTPS"
+			-> olympus.athena.plans "Asks for a journey plan from" "HTTPS"
 			-> elysium "Follows her journey on"
+			-> elysium.app "Follows her journey on" "HTTPS"
+			-> elysium.feed.controller "Reads her feed from" "HTTPS / JSON"
 		}
 		zeus = person "Zeus" "Lord of the pantheon, the One: reads its census and health, and orders where its journeys must go next." "bearer:eagle" {
 			-> erebos "Checks the pantheon's health in"
+			-> erebos.watchtower "Watches dashboards and alerts in" "HTTPS"
 			-> asphodel "Reads the census in"
+			-> asphodel.dashboards "Reads the census on" "HTTPS"
+			-> asphodel.oracle.resolvers "Queries the census through" "GraphQL"
 			-> olympus "Orders new plans from"
+			-> olympus.portal "Issues orders from" "HTTPS"
+			-> olympus.zeus.aggregator "Reads the realms' state through" "HTTPS"
+			-> olympus.athena.strategy "Reshapes plans with" "HTTPS"
+			-> moirai.spindle "Steers running journeys in" "HTTPS"
 		}
 		
 		olympus -> lethe "Checks consent with"
@@ -65,7 +79,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 		
 		k8s_systems_ = deploymentEnvironment "Kubernetes · Systems" {
 			cluster_ = deploymentNode 			"Pantheon cluster" "" "Kubernetes" "#k8s" {
-							olympus_ns_ = deploymentNode "							olympus" "" "Kubernetes ns" "#k8s" {
+				olympus_ns_ = deploymentNode "							olympus" "" "Kubernetes ns" "#k8s" {
 					olympus_ = softwareSystemInstance olympus
 				}
 				elysium_ns_ = deploymentNode "				elysium" "" "Kubernetes ns" "#k8s" {
@@ -259,7 +273,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 			cluster_ = deploymentNode "Pantheon cluster" "" "Kubernetes" "#k8s" {
 				ingress_ = infrastructureNode "Traefik IngressRoutes" "" "Traefik" "#traefik"
 				
-				olympus_ns_ = deploymentNode "				olympus" "" "Kubernetes ns" "#k8s" {
+				olympus_ns_ = deploymentNode "olympus" "" "Kubernetes ns" "#k8s" {
 					gateway_d_ = deploymentNode "zeus-gateway" "" "Docker" "#docker" {
 						gateway_ = containerInstance olympus.zeus
 					}
@@ -279,7 +293,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 						ambrosia_ = containerInstance olympus.ambrosia
 					}
 				}
-				elysium_ns_ = deploymentNode "				elysium" "" "Kubernetes ns" "#k8s" {
+				elysium_ns_ = deploymentNode "elysium" "" "Kubernetes ns" "#k8s" {
 					feed_d_ = deploymentNode "feed" "" "Docker" "#docker" {
 						feed_ = containerInstance elysium.feed
 					}
@@ -299,7 +313,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 						ambrosiaviews_ = containerInstance elysium.ambrosiaviews
 					}
 				}
-				moirai_ns_ = deploymentNode "				moirai" "" "Kubernetes ns" "#k8s" {
+				moirai_ns_ = deploymentNode "moirai" "" "Kubernetes ns" "#k8s" {
 					clotho_d_ = deploymentNode "clotho" "" "Docker" "#docker" {
 						clotho_ = containerInstance moirai.clotho
 					}
@@ -319,7 +333,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 						loom_ = containerInstance moirai.loom
 					}
 				}
-				lethe_ns_ = deploymentNode "				lethe" "" "Kubernetes ns" "#k8s" {
+				lethe_ns_ = deploymentNode "lethe" "" "Kubernetes ns" "#k8s" {
 					api_d_ = deploymentNode "api" "" "Docker" "#docker" {
 						api_ = containerInstance lethe.api
 					}
@@ -339,7 +353,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 						vault_ = containerInstance lethe.vault
 					}
 				}
-				erebos_ns_ = deploymentNode "				erebos" "" "Kubernetes ns" "#k8s" {
+				erebos_ns_ = deploymentNode "erebos" "" "Kubernetes ns" "#k8s" {
 					pager_d_ = deploymentNode "pager" "" "Docker" "#docker" {
 						pager_ = containerInstance erebos.pager
 					}
@@ -356,7 +370,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 						tracestore_ = containerInstance erebos.tracestore
 					}
 				}
-				asphodel_ns_ = deploymentNode "				asphodel" "" "Kubernetes ns" "#k8s" {
+				asphodel_ns_ = deploymentNode "asphodel" "" "Kubernetes ns" "#k8s" {
 					oracle_d_ = deploymentNode "pythia" "" "Docker" "#docker" {
 						oracle_ = containerInstance asphodel.oracle
 					}
@@ -376,7 +390,7 @@ workspace "Da Pantheon" "Cloud landscape." {
 						schedule_ = containerInstance asphodel.schedule
 					}
 				}
-				tartarus_ns_ = deploymentNode "				tartarus" "" "Kubernetes ns" "#k8s" {
+				tartarus_ns_ = deploymentNode "tartarus" "" "Kubernetes ns" "#k8s" {
 					cerberus_d_ = deploymentNode "cerberus" "" "Docker" "#docker" {
 						cerberus_ = containerInstance tartarus.cerberus
 					}
